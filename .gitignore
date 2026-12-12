@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (kept out of version control, see README)
+dataset*/
+*.zip
+*.tar.gz
+*.record
+*.csv
+
+# Trained models and checkpoints
+*.tflite
+*.h5
+*.keras
+saved_model/
+my_custom_model/
+object_detection_model/
+object_detection_model_tflite/
+*_classification_model/
+*_classification_model_v*/
+
+# Cloned third-party repos used in notebook 02
+models/
+GenerateTFRecord/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

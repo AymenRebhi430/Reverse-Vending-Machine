@@ -1,0 +1,22 @@
+# Core
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+
+# Deep learning (notebooks were developed with TensorFlow 2.x)
+tensorflow>=2.8,<2.16
+tflite-runtime  # optional: lightweight inference on edge devices
+
+# Computer vision
+opencv-python
+Pillow
+scikit-image
+rembg
+
+# Utilities
+gdown
+
+# Object detection (notebook 02) additionally requires the TensorFlow Object
+# Detection API, installed from https://github.com/tensorflow/models
